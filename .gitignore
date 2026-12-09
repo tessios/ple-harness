@@ -1,0 +1,23 @@
+# secrets and local configuration
+.env
+.env.*
+*.key
+*.pem
+secrets/
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# local runs
+runs/
+.cache/
+*.log
+
+# os
+.DS_Store
